@@ -1,6 +1,7 @@
+
 <img width="1920" height="2800" alt="Balneabilidade SP para Amazfit: prévias e QR de cada modelo" src="https://github.com/user-attachments/assets/0b6155ac-82e6-4443-8315-e3ce695a05e1" />
 <a href="https://apps.garmin.com/apps/e284cd1f-323d-4238-902c-51adb38f6cc0">
-  <img width="1920" height="500" alt="Balneabilidade SP também no Garmin: abrir na loja Connect IQ" src="https://github.com/user-attachments/assets/ffd673a9-f4e4-41d2-8a20-12c2df463f01" />
+  <img width="1920" height="500" alt="balneabilidade-sp_tarja-garmin" src="https://github.com/user-attachments/assets/d7f3548f-156e-4595-82db-03b9000ee40a" />
 </a>
 
 # Balneabilidade SP — mini app Zepp OS
