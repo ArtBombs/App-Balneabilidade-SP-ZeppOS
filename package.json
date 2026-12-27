@@ -1,0 +1,10 @@
+{
+  "name": "balneabilidade-sp",
+  "version": "1.0.9",
+  "private": true,
+  "description": "Zepp OS mini app - CETESB bathing water ratings for the beaches and reservoirs of Sao Paulo / balneabilidade das praias e represas de SP",
+  "devDependencies": {
+    "@zeppos/device-types": "^4.0.0",
+    "@zeppos/zml": "^0.0.43"
+  }
+}
