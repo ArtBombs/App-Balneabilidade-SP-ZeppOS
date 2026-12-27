@@ -1,3 +1,5 @@
+<img width="1920" height="2800" alt="balneabilidade-sp_loja_pt" src="https://github.com/user-attachments/assets/0b6155ac-82e6-4443-8315-e3ce695a05e1" />
+
 # Balneabilidade SP — mini app Zepp OS
 
 **PT** · Dá pra entrar na água? A classificação oficial da **CETESB** para as **praias e represas de São Paulo**, no pulso: própria ou imprópria para banho, ponto por ponto. São as **175 praias do litoral**, em 15 municípios, e os pontos de banho das represas **Guarapiranga, Billings, Rio Grande e Cantareira**, com os boletins anteriores.
