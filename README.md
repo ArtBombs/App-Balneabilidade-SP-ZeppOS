@@ -30,7 +30,7 @@ App independente e gratuito, sem vínculo com a CETESB. Não coleta dados pessoa
 <table>
   <tr>
     <td width="33%" align="center" valign="top"><img src="docs/instalar/redondo-nxp.png" width="240" alt="QR: Balance, Cheetah Pro"><br><b>Balance, Cheetah Pro</b></td>
-    <td width="33%" align="center" valign="top"><img src="docs/instalar/redondo-zps.png" width="240" alt="QR: Balance 2, Balance 3, Balance Ultra, Active Max, T-Rex 3, T-Rex 3 Pro (48 mm), T-Rex Ultra 2, Cheetah 2 Ultra"><br><b>Balance 2, Balance 3, Balance Ultra,<br>Active Max, T-Rex 3, T-Rex 3 Pro (48 mm),<br>T-Rex Ultra 2, Cheetah 2 Ultra</b></td>
+    <td width="33%" align="center" valign="top"><img src="docs/instalar/redondo-zps.png" width="240" alt="QR: Balance 2, Balance 3, Balance Ultra, Active Max, T-Rex 3, T-Rex 3 Pro (48 mm), T-Rex Ultra 2, Cheetah 2 Ultra"><br><b>Balance 2, Balance 3, Balance Ultra, Active Max, T-Rex 3, T-Rex 3 Pro (48 mm), T-Rex Ultra 2, Cheetah 2 Ultra</b></td>
     <td width="33%" align="center" valign="top"><img src="docs/instalar/quadrado-zps.png" width="240" alt="QR: Bip 6, Active 2 (Square)"><br><b>Bip 6, Active 2 (Square)</b></td>
   </tr>
   <tr>
