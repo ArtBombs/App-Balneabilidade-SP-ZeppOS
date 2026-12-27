@@ -27,12 +27,18 @@ App independente e gratuito, sem vínculo com a CETESB. Não coleta dados pessoa
 2. Na página do seu relógio, abra **Modo desenvolvedor** e toque no leitor de QR, no canto de cima. A câmera comum do celular não instala. · *On your watch's page, open **Developer Mode** and tap the QR reader in the top corner. The regular phone camera will not install it.*
 3. Leia o QR do **seu modelo**: cada relógio só aceita o dele. · *Scan the code for **your model**: each watch only accepts its own.*
 
-| | | |
-| :---: | :---: | :---: |
-| <img src="docs/instalar/redondo-nxp.png" width="250" alt="QR: Balance, Cheetah Pro"> | <img src="docs/instalar/redondo-zps.png" width="250" alt="QR: Balance 2, Balance 3, Balance Ultra, Active Max, T-Rex 3, T-Rex 3 Pro 48 mm, T-Rex Ultra 2, Cheetah 2 Ultra"> | <img src="docs/instalar/quadrado-zps.png" width="250" alt="QR: Bip 6, Active 2 Square"> |
-| **Balance, Cheetah Pro** | **Balance 2, Balance 3, Balance Ultra, Active Max, T-Rex 3, T-Rex 3 Pro (48 mm), T-Rex Ultra 2, Cheetah 2 Ultra** | **Bip 6, Active 2 (Square)** |
-| <img src="docs/instalar/quadrado-nxp.png" width="250" alt="QR: GTS 4, Cheetah Square"> | <img src="docs/instalar/quadrado-apollo.png" width="250" alt="QR: Active"> | |
-| **GTS 4, Cheetah (Square)** | **Active** | |
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="docs/instalar/redondo-nxp.png" width="240" alt="QR: Balance, Cheetah Pro"><br><b>Balance, Cheetah Pro</b></td>
+    <td width="33%" align="center" valign="top"><img src="docs/instalar/redondo-zps.png" width="240" alt="QR: Balance 2, Balance 3, Balance Ultra, Active Max, T-Rex 3, T-Rex 3 Pro (48 mm), T-Rex Ultra 2, Cheetah 2 Ultra"><br><b>Balance 2, Balance 3, Balance Ultra,<br>Active Max, T-Rex 3, T-Rex 3 Pro (48 mm),<br>T-Rex Ultra 2, Cheetah 2 Ultra</b></td>
+    <td width="33%" align="center" valign="top"><img src="docs/instalar/quadrado-zps.png" width="240" alt="QR: Bip 6, Active 2 (Square)"><br><b>Bip 6, Active 2 (Square)</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="docs/instalar/quadrado-nxp.png" width="240" alt="QR: GTS 4, Cheetah (Square)"><br><b>GTS 4, Cheetah (Square)</b></td>
+    <td width="33%" align="center" valign="top"><img src="docs/instalar/quadrado-apollo.png" width="240" alt="QR: Active"><br><b>Active</b></td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 ## Telas
 
